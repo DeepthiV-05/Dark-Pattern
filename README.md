@@ -126,9 +126,9 @@ DarkPatternExposer/
 
 ---
 
-## Author
+## Authors
 
-Mohana Priya M
+Mohana Priya M, Deepthi V, Harisha F
 
 M.Tech Artificial Intelligence
 
