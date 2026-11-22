@@ -169,7 +169,44 @@ DarkGuard-AI/
 ```
 
 ---
+## 📊 Dataset Information
 
+DarkGuard AI uses multiple datasets for dark-pattern detection, combining publicly available datasets with synthetic data.
+
+### Datasets Used
+
+| Dataset | Source | Purpose |
+|---|---|---|
+| EC DarkPattern | [GitHub](https://github.com/yamanalab/ec-darkpattern) | Text-based dark-pattern detection and classification |
+| ContextRico-DP | [Zenodo](https://zenodo.org/records/15036779) | Exploration of contextual and visual dark patterns |
+| Deceptive UX: Synthetic Dataset for Dark Pattern Classification | [IEEE DataPort](https://ieee-dataport.org/documents/deceptive-ux-synthetic-dataset-dark-pattern-classification) | Synthetic data for dark-pattern classification and model experimentation |
+
+### Dataset Processing
+
+The textual data used for model development underwent preprocessing, including:
+
+- Data cleaning
+- Duplicate removal
+- Text normalization
+- Label preparation
+- TF-IDF feature extraction
+
+### Dataset Usage
+
+These datasets supported experimentation with:
+
+- Logistic Regression
+- Linear Support Vector Machine (SVM)
+- Multinomial Naive Bayes
+- BERT-based text classification
+
+ContextRico-DP was explored for contextual and visual dark-pattern analysis but was not integrated into the implemented text-classification pipeline.
+
+### Dataset Availability
+
+The datasets are not stored in this repository. Refer to the original sources linked above for access and licensing information.
+
+Dataset files and trained model artifacts are excluded from version control to keep the repository lightweight.
 ## Installation
 
 ### Prerequisites
