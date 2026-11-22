@@ -1,0 +1,47 @@
+# Datasets
+dataset/
+datasets/
+data/
+**/dataset/
+**/datasets/
+**/data/
+ContextRico-DP/
+
+# Dataset files
+*.csv
+*.tsv
+*.xlsx
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and cache
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Trained model artifacts
+backend/models/**
+!backend/models/.gitkeep

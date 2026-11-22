@@ -1,0 +1,14 @@
+{
+  "run_id": "grouped-20261104T064820Z",
+  "created_utc": "2026-11-04T06:48:20.232133+00:00",
+  "seed": 42,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.0",
+    "torch": "2.15.0+cpu"
+  },
+  "artifacts_are_experiment_scoped": true,
+  "existing_serving_models_overwritten": false
+}

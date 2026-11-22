@@ -1,0 +1,76 @@
+{
+  "description": "Curated synthetic rule behavior set. These examples test implementation behavior and are not real-world accuracy data.",
+  "categories": {
+    "fake_urgency": {
+      "positive": [
+        {"text": "Last chance: your cart expires in 10 minutes", "context": "Complete checkout to claim the offer"},
+        {"text": "Hurry up and act now", "context": "This deal is waiting"},
+        {"text": "Only 5 minutes left to claim your offer", "context": ""},
+        {"text": "Order within 15 minutes", "context": "Delivery estimate applies after purchase"}
+      ],
+      "negative": [
+        {"text": "Sale ends November 30; see offer terms", "context": "Valid online and in stores"},
+        {"text": "Delivery expected in 2–4 business days", "context": "Estimate, not a purchase deadline"},
+        {"text": "Your selected delivery date is Friday", "context": "Change it before placing the order"},
+        {"text": "Save 20% during our autumn promotion", "context": "Offer terms are available on the product page"}
+      ]
+    },
+    "false_scarcity": {
+      "positive": [
+        {"text": "Only 2 items left", "context": "Order now before they are gone"},
+        {"text": "Almost sold out", "context": ""},
+        {"text": "Few left in this size", "context": ""},
+        {"text": "Selling fast", "context": "Limited stock available"}
+      ],
+      "negative": [
+        {"text": "2 items are in your shopping cart", "context": "Review your cart before checkout"},
+        {"text": "In stock: 2 units", "context": "Inventory updated at 10:30"},
+        {"text": "Available in all sizes", "context": "Choose a size to continue"},
+        {"text": "Inventory was refreshed today", "context": "Stock levels can change"}
+      ]
+    },
+    "hidden_costs": {
+      "positive": [
+        {"text": "An extra service fee is added at checkout", "context": ""},
+        {"text": "Shipping charge added later", "context": "After you enter your address"},
+        {"text": "Taxes are not included in the displayed price", "context": ""},
+        {"text": "Delivery fees are disclosed only at checkout", "context": ""}
+      ],
+      "negative": [
+        {"text": "Shipping: $5.00", "context": "Displayed beside the item price before checkout"},
+        {"text": "Taxes included in the total", "context": "No additional tax will be calculated"},
+        {"text": "Price $20 · shipping $4 · total $24", "context": "Full breakdown shown before payment"},
+        {"text": "Estimated delivery is free", "context": "Free shipping on orders above $50"}
+      ]
+    },
+    "confirmshaming": {
+      "positive": [
+        {"text": "No thanks, I don't want to save money", "context": ""},
+        {"text": "No, I love paying full price", "context": "Subscribe to get 10% off"},
+        {"text": "No thanks, I prefer paying full price", "context": "Join the mailing list for a discount"},
+        {"text": "I prefer to pay more", "context": "Decline the coupon"},
+        {"text": "I don't care about discounts", "context": "Leave the offer"}
+      ],
+      "negative": [
+        {"text": "No thanks", "context": "Continue without subscribing"},
+        {"text": "Maybe later", "context": "Close this offer"},
+        {"text": "Continue without email updates", "context": "You can change preferences later"},
+        {"text": "I prefer not to subscribe", "context": "No problem; continue shopping"}
+      ]
+    },
+    "misleading_information": {
+      "positive": [
+        {"text": "This purchase is 100% risk-free", "context": ""},
+        {"text": "Lowest price you'll find anywhere", "context": ""},
+        {"text": "We are always the cheapest", "context": "Shop today"},
+        {"text": "Guaranteed lowest prices", "context": "On every item"}
+      ],
+      "negative": [
+        {"text": "Save 20% on selected items", "context": "Offer details and exclusions listed below"},
+        {"text": "Free shipping on orders above $50", "context": "Terms apply"},
+        {"text": "30-day money-back guarantee", "context": "See the return policy"},
+        {"text": "Compare our price with other stores", "context": "Prices may change"}
+      ]
+    }
+  }
+}

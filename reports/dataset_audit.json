@@ -1,0 +1,32 @@
+{
+  "file": "data/raw/dataset.tsv",
+  "rows": 2356,
+  "columns": [
+    "page_id",
+    "text",
+    "label",
+    "Pattern Category"
+  ],
+  "missing_by_column": {
+    "page_id": 0,
+    "text": 0,
+    "label": 0,
+    "Pattern Category": 0
+  },
+  "exact_duplicate_rows": 0,
+  "duplicate_text_rows": 0,
+  "label_distribution": {
+    "1": 1178,
+    "0": 1178
+  },
+  "category_distribution": {
+    "Not Dark Pattern": 1178,
+    "Scarcity": 418,
+    "Social Proof": 312,
+    "Urgency": 210,
+    "Misdirection": 195,
+    "Obstruction": 27,
+    "Sneaking": 12,
+    "Forced Action": 4
+  }
+}

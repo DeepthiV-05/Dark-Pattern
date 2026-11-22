@@ -1,0 +1,58 @@
+{
+  "dataset": "data/raw/dataset.tsv",
+  "task": "binary dark-pattern text classification using source labels",
+  "base_model": "bert-base-uncased",
+  "epochs": 3,
+  "max_length": 192,
+  "cleaned_rows": 2349,
+  "train_rows": 1879,
+  "test_rows": 470,
+  "label_distribution": {
+    "0": 1171,
+    "1": 1178
+  },
+  "accuracy": 0.9702127659574468,
+  "macro_f1": 0.9702122265681588,
+  "classification_report": {
+    "0": {
+      "precision": 0.9621848739495799,
+      "recall": 0.9786324786324786,
+      "f1-score": 0.9703389830508474,
+      "support": 234.0
+    },
+    "1": {
+      "precision": 0.978448275862069,
+      "recall": 0.961864406779661,
+      "f1-score": 0.9700854700854701,
+      "support": 236.0
+    },
+    "accuracy": 0.9702127659574468,
+    "macro avg": {
+      "precision": 0.9703165749058245,
+      "recall": 0.9702484427060698,
+      "f1-score": 0.9702122265681588,
+      "support": 470.0
+    },
+    "weighted avg": {
+      "precision": 0.9703511778886169,
+      "recall": 0.9702127659574468,
+      "f1-score": 0.9702116871788706,
+      "support": 470.0
+    }
+  },
+  "confusion_matrix_labels_0_then_1": [
+    [
+      229,
+      5
+    ],
+    [
+      9,
+      227
+    ]
+  ],
+  "limitations": [
+    "The model predicts the dataset's binary labels, not the five DarkGuard categories.",
+    "A predicted dark-pattern label does not prove a claim is false.",
+    "The evaluation uses a random stratified split; related page samples may make scores optimistic."
+  ]
+}

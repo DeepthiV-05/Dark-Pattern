@@ -1,0 +1,21 @@
+DarkGuard grouped binary baseline classification report
+Evaluation date: 2026-11-05
+Model: TF-IDF word unigram/bigram + LogisticRegression(class_weight=balanced)
+Task: binary classification using source label column; not DarkGuard five-category classification
+Split: first fold of StratifiedGroupKFold(n_splits=5, shuffle=True); approximately 80:20 rows with page_id groups kept intact (seed 42)
+
+              precision    recall  f1-score   support
+
+           0       0.93      0.97      0.95       235
+           1       0.96      0.92      0.94       236
+
+    accuracy                           0.94       471
+   macro avg       0.95      0.94      0.94       471
+weighted avg       0.95      0.94      0.94       471
+
+Confusion matrix (actual rows, predicted columns; labels 0, 1):
+[227, 8]
+[18, 218]
+
+ROC-AUC: 0.984403
+PR-AUC (average precision): 0.987079

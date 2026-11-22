@@ -1,0 +1,10 @@
+services:
+  darkguard-api:
+    build:
+      context: ./backend
+    ports:
+      - "127.0.0.1:8001:8000"
+    environment:
+      DARKGUARD_MODEL_DIR: /app/models
+    volumes:
+      - ./backend/models:/app/models:ro

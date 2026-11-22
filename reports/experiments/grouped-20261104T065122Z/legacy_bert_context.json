@@ -1,0 +1,25 @@
+{
+  "status": "historical random-row split; not comparable to grouped test metrics",
+  "dataset": "data/raw/dataset.tsv",
+  "base_model": "bert-base-uncased",
+  "accuracy": 0.9702127659574468,
+  "macro_f1": 0.9702122265681588,
+  "confusion_matrix_labels_0_then_1": [
+    [
+      229,
+      5
+    ],
+    [
+      9,
+      227
+    ]
+  ],
+  "best_checkpoint_step": 470,
+  "checkpoint_epoch": 2.0,
+  "artifact_identical_to_checkpoint_470": true,
+  "transformers_runtime_installed": true,
+  "torch_device": "CPU-only in this environment",
+  "page_id_groups_crossing_legacy_train_test": 127,
+  "note": "Do not treat this existing score as page-independent generalization; the checkpoint trained on a random row split with page overlap. Transformers was installed into the project virtual environment for the separate multilabel experiment; the binary API model and legacy artifact were not modified.",
+  "transformers_version": "4.57.6"
+}

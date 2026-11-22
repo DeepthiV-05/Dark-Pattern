@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "DarkGuard AI",
+  "version": "0.1.0",
+  "version_name": "0.1.0-dev",
+  "description": "Evidence-aware warnings for potentially deceptive e-commerce design patterns.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:8010/*", "http://localhost:8010/*"],
+  "action": {"default_title": "DarkGuard AI", "default_popup": "popup/popup.html"},
+  "background": {"service_worker": "background/service-worker.js"},
+  "content_scripts": [{"matches": ["http://*/*", "https://*/*"], "js": ["content/content.js"], "run_at": "document_idle"}]
+}

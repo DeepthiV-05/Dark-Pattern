@@ -1,0 +1,104 @@
+{
+  "evaluation_date": "2026-11-05",
+  "dataset": "data\\raw\\dataset.tsv",
+  "dataset_rows_raw": 2356,
+  "dataset_rows_after_cleaning_and_deduplication": 2349,
+  "rows_removed_by_cleaning_or_deduplication": 7,
+  "rows_removed_by_exact_text_label_deduplication_after_cleaning": 7,
+  "missing_values_by_column_raw": {
+    "page_id": 0,
+    "text": 0,
+    "label": 0,
+    "Pattern Category": 0
+  },
+  "exact_duplicate_rows_raw": 0,
+  "duplicate_text_rows_raw": 0,
+  "task": "binary classification using source label column; not DarkGuard five-category classification",
+  "model_name": "TF-IDF word unigram/bigram + LogisticRegression(class_weight=balanced)",
+  "preprocessing": {
+    "text": "strip surrounding whitespace",
+    "tfidf_ngram_range": [
+      1,
+      2
+    ],
+    "tfidf_min_df": 1,
+    "tfidf_max_features": 50000,
+    "tfidf_strip_accents": "unicode",
+    "fit_scope": "TF-IDF vocabulary and weights fit on training partition only"
+  },
+  "split": {
+    "method": "first fold of StratifiedGroupKFold(n_splits=5, shuffle=True); approximately 80:20 rows with page_id groups kept intact",
+    "random_seed": 42,
+    "train_samples": 1878,
+    "test_samples": 471,
+    "train_page_groups": 997,
+    "test_page_groups": 251,
+    "overlapping_page_groups": 0,
+    "train_class_distribution": {
+      "0": 936,
+      "1": 942
+    },
+    "test_class_distribution": {
+      "0": 235,
+      "1": 236
+    }
+  },
+  "class_distribution": {
+    "0": 1171,
+    "1": 1178
+  },
+  "metrics": {
+    "accuracy": 0.9447983014861996,
+    "precision_macro": 0.9455661910782012,
+    "precision_weighted": 0.9456066063198855,
+    "recall_macro": 0.9448431301839163,
+    "recall_weighted": 0.9447983014861996,
+    "f1_macro": 0.9447781385281385,
+    "f1_weighted": 0.9447758981994651,
+    "per_class": {
+      "0": {
+        "precision": 0.926530612244898,
+        "recall": 0.9659574468085106,
+        "f1-score": 0.9458333333333333,
+        "support": 235.0
+      },
+      "1": {
+        "precision": 0.9646017699115044,
+        "recall": 0.923728813559322,
+        "f1-score": 0.9437229437229437,
+        "support": 236.0
+      }
+    },
+    "classification_averages": {
+      "macro avg": {
+        "precision": 0.9455661910782012,
+        "recall": 0.9448431301839163,
+        "f1-score": 0.9447781385281385,
+        "support": 471.0
+      },
+      "weighted avg": {
+        "precision": 0.9456066063198855,
+        "recall": 0.9447983014861996,
+        "f1-score": 0.9447758981994651,
+        "support": 471.0
+      }
+    },
+    "roc_auc": 0.9844031734583485,
+    "pr_auc_average_precision": 0.9870785243350277,
+    "confusion_matrix_labels_0_then_1": [
+      [
+        227,
+        8
+      ],
+      [
+        18,
+        218
+      ]
+    ]
+  },
+  "limitations": [
+    "This evaluates the source dataset's binary label, not DarkGuard's five-category detector.",
+    "page_id groups do not cross partitions; the dataset contains no explicit domain field, so cross-domain leakage cannot be assessed independently.",
+    "Scores estimate performance on this dataset and split only; they do not establish real-world deployment performance or deception intent."
+  ]
+}
